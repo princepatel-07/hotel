@@ -23,6 +23,27 @@
   font-size: calc(10px + 2vmin);
   color: white;
 }
+/* Hover effect for navbar links */
+.nav-link:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s;
+}
+
+/* Optional: smooth slide-down for collapse menu (Bootstrap default is instant) */
+.collapse.navbar-collapse.show {
+  animation: slideDown 0.5s ease forwards;
+}
+
+@keyframes slideDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 
 .App-link {
   color: #61dafb;
@@ -35,4 +56,42 @@
   to {
     transform: rotate(360deg);
   }
+}
+/* Hover effect for navbar links */
+.nav-link:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s;
+}
+
+/* Slide down animation for Bootstrap collapse */
+@keyframes slideDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+}
+
+/* Apply slideDown when collapse shows */
+.collapse.navbar-collapse.show {
+  animation: slideDown 0.5s ease forwards;
+}
+
+/* Slide up effect when collapsing */
+.collapsing {
+  animation: slideUp 0.5s ease forwards;
 }

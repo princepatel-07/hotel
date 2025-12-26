@@ -1,0 +1,129 @@
+function Services() {
+ const services = [
+  {
+    img: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80",
+    title: "Room Service",
+    desc: "24/7 in-room dining with gourmet meals."
+  },
+  {
+    img: "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80",
+    title: "Free Wi-Fi",
+    desc: "High-speed internet throughout the hotel."
+  },
+  {
+  img: "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=800&q=80",
+  title: "Airport Pickup",
+  desc: "Comfortable airport transfers on demand."
+},
+  {
+  img: "https://thumbs.dreamstime.com/b/swimming-pool-4879330.jpg",
+  title: "Swimming Pool",
+  desc: "Indoor and outdoor pools with lounge area."
+},
+  {
+  img: "data:image/jpeg;base64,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",
+  title: "sports",
+  desc: "sports in are football, baseball, basketball."
+},
+  {
+    img: "https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=800&q=80",
+    title: "Gym & Fitness",
+    desc: "Fully equipped fitness center open 24/7."
+  },
+  {
+    img: "https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=800&q=80",
+    title: "Restaurant",
+    desc: "Fine dining and multi-cuisine options."
+  },
+  {
+    img: "https://plus.unsplash.com/premium_photo-1679547202918-bf37285d3caf?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y29uZmVyZW5jZSUyMGhhbGx8ZW58MHx8MHx8fDA%3D",
+    title: "Conference Hall",
+    desc: "Professional spaces for business meetings."
+  }
+];
+
+
+  return (
+    <div className="container my-5">
+
+      {/* Heading */}
+      <div className="text-center mb-5 animate__animated animate__fadeInDown">
+        <h2 className="fw-bold">Our Services</h2>
+        <p className="text-muted">Explore the wide range of luxurious services we provide</p>
+      </div>
+
+      {/* Service Cards */}
+      <div className="row g-4">
+        {services.map((service, idx) => (
+          <div
+            key={idx}
+            className="col-md-4 col-lg-3 mb-4 animate__animated animate__fadeInUp"
+            style={{ animationDelay: `${idx * 0.1}s` }}
+          >
+            <div className="card h-100 border-0 shadow-sm hover-shadow">
+              <img src={service.img} className="card-img-top rounded-top" alt={service.title} />
+              <div className="card-body text-center">
+                <h6 className="fw-semibold">{service.title}</h6>
+                <p className="small text-secondary">{service.desc}</p>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      {/* Extra Highlights */}
+      <div className="row mt-5 text-center">
+        <div className="col-md-4 mb-3 animate__animated animate__fadeInLeft">
+          <h4 className="fw-bold">⭐ Premium Quality</h4>
+          <p className="text-secondary">All services are designed for a luxurious and comfortable experience.</p>
+        </div>
+        <div className="col-md-4 mb-3 animate__animated animate__fadeInUp">
+          <h4 className="fw-bold">🌍 Accessible & Convenient</h4>
+          <p className="text-secondary">Easily accessible hotel location with convenient service options.</p>
+        </div>
+        <div className="col-md-4 mb-3 animate__animated animate__fadeInRight">
+          <h4 className="fw-bold">💼 Business & Leisure</h4>
+          <p className="text-secondary">Perfect amenities for both business travelers and leisure guests.</p>
+        </div>
+      </div>
+
+      {/* Gallery Section */}
+      {/* <div className="mt-5">
+        <h4 className="fw-semibold mb-4 text-center animate__animated animate__fadeInUp">Service Gallery</h4>
+        <div className="row g-3">
+          {services.slice(0, 8).map((service, idx) => (
+            <div key={idx} className="col-md-3 animate__animated animate__zoomIn" style={{ animationDelay: `${idx*0.1}s` }}>
+              <div className="card border-0 shadow-sm">
+                <img src={service.img} className="card-img-top rounded" alt={service.title} />
+              </div>
+            </div>
+          ))}
+        </div>
+      </div> */}
+{/* GALLERY SECTION */}
+<div className="container my-5">
+  <h2 className="text-center mb-4 fade-text">Our Gallery</h2>
+  <div className="row g-3">
+    {[
+      "https://images.unsplash.com/photo-1611892440504-42a792e24d32",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
+    ].map((img, i) => (
+      <div className="col-6 col-md-3" key={i}>
+        <img
+          src={img}
+          className="img-fluid rounded shadow-sm img-zoom"
+          alt="hotel gallery"
+          style={{ height: "200px", objectFit: "cover", width: "100%" }}
+        />
+      </div>
+    ))}
+  </div>
+</div>
+
+    </div>
+  ); 
+}
+
+export default Services;
